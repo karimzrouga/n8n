@@ -13,9 +13,3 @@
 5. Wait one minute for your instance to update
 6. You're all set!
 
-### Important Notes
-
-- The instance is free for 90 days
-- After this period, the database costs $7/month
-
-Inspired by [ready4mars](https://github.com/ready4mars/n8n-render)
